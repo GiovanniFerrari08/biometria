@@ -4,6 +4,10 @@ Sistema web de autenticação por **biometria facial** com **níveis de acesso**
 
 Projeto acadêmico da APS do 6º semestre de Ciência da Computação (UNIP).
 
+| Tela inicial | Código de segurança para cadastro |
+|---|---|
+| ![Tela inicial com os três níveis de acesso](docs/img/inicio.png) | ![Janela pedindo o código de segurança](docs/img/codigo-seguranca.png) |
+
 ## Como funciona
 
 1. **Cadastro:** depois de informar um código de segurança, o usuário envia nome, e-mail, telefone, nível de acesso (1 a 3) e uma foto.
